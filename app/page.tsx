@@ -48,7 +48,7 @@ export default function HomePage() {
           <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center md:items-start gap-8 shadow-xl">
             <div className="text-center space-y-3 shrink-0">
               <img
-                src="/profile.jpg"
+                src="/profile.png"
                 alt="Ameer Muavia Dullu"
                 className="w-28 h-28 rounded-full object-cover border-2 border-emerald-500 shadow-lg mx-auto"
               />

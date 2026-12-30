@@ -23,7 +23,7 @@ export default function Navbar() {
             className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 hover:border-emerald-500/40 text-slate-200 transition text-xs font-medium"
           >
             <img
-              src="/profile.jpg"
+              src="/profile.png"
               alt="Ameer Muavia Dullu"
               className="w-5 h-5 rounded-full object-cover border border-emerald-500"
             />
